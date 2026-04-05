@@ -1,0 +1,9 @@
+.env
+__pycache__/
+*.pyc
+*.pyo
+.sixth/
+faiss_index/
+*.egg-info/
+dist/
+build/
